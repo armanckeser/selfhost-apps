@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.8.1
+    image: ghcr.io/armanckeser/github-stars-organizer:1.8.2
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,10 +106,10 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.8.1
+  version: 1.8.2
   update_at: 2026-11-26
   release_notes:
-    en_US: Asks for a star when you quit the organizer; npm homepage points at the organizer section.
+    en_US: "Self-hosted installs: a repo you unstar on GitHub now disappears from stard on the next import, instead of staying forever (#191, thanks @thelastblt). The quick import still reads only new stars when nothing else changed."
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues
