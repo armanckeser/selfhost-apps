@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.8.2
+    image: ghcr.io/armanckeser/github-stars-organizer:1.9.0
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,10 +106,14 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.8.2
-  update_at: 2026-11-26
+  version: 1.9.0
+  update_at: 2026-11-29
   release_notes:
-    en_US: "Self-hosted installs: a repo you unstar on GitHub now disappears from stard on the next import, instead of staying forever (#191, thanks @thelastblt). The quick import still reads only new stars when nothing else changed."
+    en_US: |-
+      - **Home page.** Type any GitHub username and see what Stard makes of those stars: the year's Wrapped card, the character with their three strongest creatures on the arena, a top-four card for the profile README, and their Lists. A new Home link opens it.
+      - **Wrapped** names the class you star like (Scout, Veteran, Specialist, Collector, Archivist or Maintainer), plus your earliest, oldest and smallest finds.
+      - Profile and Wrapped links lead to their own pages instead of the game.
+      - The credit line in published Lists links to the README composer.
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues

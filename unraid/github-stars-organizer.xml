@@ -19,7 +19,7 @@ Needs a classic GitHub token with the repo scope, which you paste into the insta
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/github-stars-organizer.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/github-stars-organizer.png</Icon>
-  <Changes>1.8.2: Self-hosted installs: a repo you unstar on GitHub now disappears from stard on the next import, instead of staying forever (#191, thanks @thelastblt). The quick import still reads only new stars when nothing else changed.</Changes>
+  <Changes>1.9.0: - **Home page.** Type any GitHub username and see what Stard makes of those stars: the year's Wrapped card, the character with their three strongest creatures on the arena, a top-four card for the profile README, and their Lists. A new Home link opens it.</Changes>
   <License>AGPL-3.0-or-later</License>
   <Requires>GitHub token (classic, repo scope). Create one at https://github.com/settings/tokens/new?scopes=repo</Requires>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/github-stars-organizer-1.png</Screenshot>
