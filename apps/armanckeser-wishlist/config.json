@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "A wishlist that makes you wait before you buy.",
-  "tipi_version": 33000,
-  "version": "0.33.0",
+  "tipi_version": 34000,
+  "version": "0.34.0",
   "source": "https://github.com/armanckeser/wishlist",
   "website": "https://github.com/armanckeser/wishlist",
   "exposable": true,
@@ -29,6 +29,6 @@
       "env_variable": "WISHLIST_DB"
     }
   ],
-  "created_at": 1792885223000,
-  "updated_at": 1792885223000
+  "created_at": 1796043062000,
+  "updated_at": 1796043062000
 }

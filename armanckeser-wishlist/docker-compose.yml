@@ -5,7 +5,7 @@ services:
       APP_HOST: wishlist_app_1
       APP_PORT: 8080
   app:
-    image: ghcr.io/armanckeser/wishlist:0.33.0
+    image: ghcr.io/armanckeser/wishlist:0.34.0
     container_name: wishlist_app_1
     restart: on-failure
     stop_grace_period: 1m

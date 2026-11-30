@@ -1,7 +1,7 @@
 name: kumbara
 services:
   app:
-    image: ghcr.io/armanckeser/kumbara:0.27.0
+    image: ghcr.io/armanckeser/kumbara:0.29.0
     container_name: kumbara-app
     restart: unless-stopped
     environment:
@@ -101,10 +101,10 @@ x-casaos:
   index: /
   port_map: "5182"
   scheme: http
-  version: 0.27.0
-  update_at: 2026-10-25
+  version: 0.29.0
+  update_at: 2026-11-30
   release_notes:
-    en_US: "Design pass across the app: merchant logos on every list, one row shape (face, name, one quiet line, amount), a new transaction sheet header, plain group labels, subscriptions as rows with actions in their sheet, and no checkboxes on phones until a long-press."
+    en_US: "Ask your own AI about your money. Kumbara now has a read-only MCP server at /api/mcp for Claude Desktop, Claude Code and Cursor, and an agent skill for coding agents (npx skills add armanckeser/kumbara). Copy the agent token from More, then Agent access. The compose stack also passes AGENT_API_TOKEN through if you want to set your own. (#54, #55, #56)"
   website: https://github.com/armanckeser/kumbara
   repo: https://github.com/armanckeser/kumbara
   support: https://github.com/armanckeser/kumbara/issues

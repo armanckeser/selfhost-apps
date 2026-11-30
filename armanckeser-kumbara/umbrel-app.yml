@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-kumbara
 category: finance
 name: Kumbara
-version: 0.27.0
+version: 0.29.0
 tagline: Budgeting that files your bank feed for you and opens instantly on your phone.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/icon.png
 description: |-
@@ -24,7 +24,7 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/3.png
   - https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/4.png
 path: ""
-releaseNotes: "Design pass across the app: merchant logos on every list, one row shape (face, name, one quiet line, amount), a new transaction sheet header, plain group labels, subscriptions as rows with actions in their sheet, and no checkboxes on phones until a long-press."
+releaseNotes: "Ask your own AI about your money. Kumbara now has a read-only MCP server at /api/mcp for Claude Desktop, Claude Code and Cursor, and an agent skill for coding agents (npx skills add armanckeser/kumbara). Copy the agent token from More, then Agent access. The compose stack also passes AGENT_API_TOKEN through if you want to set your own. (#54, #55, #56)"
 dependencies: []
 defaultUsername: ""
 defaultPassword: ""

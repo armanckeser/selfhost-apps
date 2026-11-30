@@ -34,7 +34,7 @@
         "self-hosted"
       ],
       "repository": "https://github.com/armanckeser/kumbara",
-      "image": "ghcr.io/armanckeser/kumbara:0.27.0",
+      "image": "ghcr.io/armanckeser/kumbara:0.29.0",
       "supported_architectures": [
         "amd64",
         "arm64"
@@ -59,7 +59,7 @@
         "self-hosted"
       ],
       "repository": "https://github.com/armanckeser/wishlist",
-      "image": "ghcr.io/armanckeser/wishlist:0.33.0",
+      "image": "ghcr.io/armanckeser/wishlist:0.34.0",
       "supported_architectures": [
         "amd64",
         "arm64"
