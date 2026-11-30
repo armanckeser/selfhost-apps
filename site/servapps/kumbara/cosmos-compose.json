@@ -27,7 +27,7 @@
   "minVersion": "0.8.0",
   "services": {
     "{ServiceName}": {
-      "image": "ghcr.io/armanckeser/kumbara:0.29.0",
+      "image": "ghcr.io/armanckeser/kumbara:0.30.0",
       "container_name": "{ServiceName}",
       "hostname": "{ServiceName}",
       "restart": "unless-stopped",

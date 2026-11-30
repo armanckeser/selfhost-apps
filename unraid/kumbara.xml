@@ -19,7 +19,7 @@ Kumbara is a phone app you install from the browser. Every screen loads from dat
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/kumbara.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/kumbara.png</Icon>
-  <Changes>0.29.0: Ask your own AI about your money. Kumbara now has a read-only MCP server at /api/mcp for Claude Desktop, Claude Code and Cursor, and an agent skill for coding agents (npx skills add armanckeser/kumbara). Copy the agent token from More, then Agent access. The compose stack also passes AGENT_API_TOKEN through if you want to set your own. (#54, #55, #56)</Changes>
+  <Changes>0.30.0: Make a new agent token from More, then Agent access, then New token. Agents using the old token stop working at once, so a leaked token is easy to retire. (#57)</Changes>
   <License>AGPL-3.0-or-later</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/kumbara-1.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/kumbara-2.png</Screenshot>
