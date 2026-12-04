@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.9.0
+    image: ghcr.io/armanckeser/github-stars-organizer:1.10.0
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,14 +106,26 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.9.0
-  update_at: 2026-11-29
+  version: 1.10.0
+  update_at: 2026-12-03
   release_notes:
     en_US: |-
-      - **Home page.** Type any GitHub username and see what Stard makes of those stars: the year's Wrapped card, the character with their three strongest creatures on the arena, a top-four card for the profile README, and their Lists. A new Home link opens it.
-      - **Wrapped** names the class you star like (Scout, Veteran, Specialist, Collector, Archivist or Maintainer), plus your earliest, oldest and smallest finds.
-      - Profile and Wrapped links lead to their own pages instead of the game.
-      - The credit line in published Lists links to the README composer.
+      ## Wrapped 2026 for your GitHub stars
+
+      Type a username at **https://stard.armanckeser.com/wrapped** and get four story slides about the repos you starred this year.
+
+      ![Wrapped 2026 for @armanckeser: star type, taste, early call and game card](https://github.com/armanckeser/stard/releases/download/v1.10.0/wrapped-2026.png)
+
+      - **Star type.** Collector, Scout, Specialist and the rest, with your 2026 star count at poster size.
+      - **Your taste.** How much your picks grew after you starred them, from GitHub's daily star history. On the slide above, 2 picks passed 10k stars after the star went in.
+      - **Early call.** The real star curve of your best early find, with a dot where you starred. "Ahead of 95.9%" means 95.9% of that repo's stargazers came after you.
+      - **Game card.** Your stars as a stard card, with the owners of your biggest starred repos in the art window. Play your card opens the game.
+
+      Each slide saves as a 1080x1920 PNG or goes to your phone's share sheet. Link previews show the first slide.
+
+      The numbers come from public GitHub data. Star history covers the last 30 weeks, so a repo starred before that shows how many days after launch you starred instead of a curve.
+
+      **See yours:** `https://stard.armanckeser.com/wrapped/<your-username>`
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues
