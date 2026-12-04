@@ -1,0 +1,83 @@
+name: wishlist
+services:
+  app:
+    image: ghcr.io/armanckeser/wishlist:0.34.0
+    container_name: wishlist-app
+    restart: unless-stopped
+    environment:
+      POSTGRES_SERVER: wishlist-postgres
+      POSTGRES_DB: wishlist
+      POSTGRES_USER: wishlist
+      POSTGRES_PASSWORD: ""
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - target: 8080
+        published: "5185"
+        protocol: tcp
+    x-casaos:
+      envs: []
+      ports:
+        - container: "8080"
+          description:
+            en_US: Web UI
+  postgres:
+    image: postgres:17
+    container_name: wishlist-postgres
+    restart: unless-stopped
+    environment:
+      PGDATA: /var/lib/postgresql/data/pgdata
+      POSTGRES_DB: wishlist
+      POSTGRES_USER: wishlist
+      POSTGRES_HOST_AUTH_METHOD: trust
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U wishlist -d wishlist
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - type: bind
+        source: /DATA/AppData/$AppID/pgdata
+        target: /var/lib/postgresql/data/pgdata
+x-casaos:
+  id: com.armanckeser.wishlist
+  architectures:
+    - amd64
+    - arm64
+  main: app
+  author: Armanc Keser
+  developer: Armanc Keser
+  category: Utilities
+  icon: https://cdn.jsdelivr.net/gh/armanckeser/selfhost-apps@casaos/Apps/Wishlist/icon.png
+  thumbnail: https://cdn.jsdelivr.net/gh/armanckeser/selfhost-apps@casaos/Apps/Wishlist/screenshot-1.png
+  screenshot_link:
+    - https://cdn.jsdelivr.net/gh/armanckeser/selfhost-apps@casaos/Apps/Wishlist/screenshot-1.png
+  title:
+    en_US: Wishlist
+  tagline:
+    en_US: A wishlist that makes you wait before you buy.
+  description:
+    en_US: |-
+      Wishlist gives you an allowance that grows by the second. Paste a product link and the name, photo and price fill in; prices are checked daily and you are told when they drop.
+
+      Each item has to cool off before it is ready to buy, by a rule you set such as 3 days for every $100. Buying before then freezes your balance for 7 days. Friends can gift an item from a list you share.
+
+      Open the app after installing and sign up: the first account is yours.
+  tips: {}
+  index: /
+  port_map: "5185"
+  scheme: http
+  version: 0.34.0
+  update_at: 2026-11-30
+  release_notes:
+    en_US: |-
+      - **Gift lists without accounts.** Set your list to Public, send the link, and friends can tap "I'll get this" without signing up, with an optional name and note. The item comes off the list for everyone, and you get a notification.
+      - **Sign-up is invite-only by default.** The first account can always be created. After that, `SIGNUP` decides: `invite` (the default; make invite links in Settings → Sharing), `open` or `closed`. To keep the old behavior, set `SIGNUP=open`.
+      - **Links can't reach your network.** The server refuses product links and redirects that point at private, loopback or other non-public addresses, so an account can't make Wishlist fetch pages on your LAN.
+      - SECURITY.md and a security section in deployment.md list what Wishlist exposes, which outside requests the server makes, and where your data lives.
+  website: https://github.com/armanckeser/wishlist
+  repo: https://github.com/armanckeser/wishlist
+  support: https://github.com/armanckeser/wishlist/issues
