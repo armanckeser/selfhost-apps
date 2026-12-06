@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-jellymeme
 category: media
 name: Jellymeme
-version: 1.1.0
+version: 1.3.0
 tagline: Describe a scene from your Jellyfin library and get it as a captioned GIF or clip.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/jellymeme/icon.png
 description: |-
@@ -22,10 +22,10 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/jellymeme/1.png
 path: ""
 releaseNotes: |-
-  - Installs from the app stores of Cosmos, Umbrel, CasaOS/ZimaOS, Runtipi, Unraid and Portainer, through https://github.com/armanckeser/selfhost-apps. Or with one command and no checkout: `docker compose -f oci://ghcr.io/armanckeser/jellymeme-stack:latest up -d`.
-  - Images for amd64 and arm64: `ghcr.io/armanckeser/jellymeme`.
-  - Optional password: set `AUTH_PASSWORD` and every page asks for it first; a sign-in lasts 180 days.
-  - The container listens on port 8080 (was 3000), and the image is about half its old size.
+  - Sign in with your Jellyfin account, the way Jellyfin's own apps do: Jellymeme finds servers on your network, shows the users your server lists on the Jellyfin login screen, and takes a password or a Quick Connect code. You see only the libraries that user can open. API keys and `JELLYFIN_API_KEY` still work.
+  - A Giphy-compatible API: `GET /v1/gifs/search` and `GET /v1/gifs/{id}` with `api_key`, in Giphy's response shape, so code written for Giphy works by swapping the base URL. Set `JELLYMEME_API_KEY` to turn the API on. Media links render on first open, are cached after that, and the top 3 results of a search start rendering right away.
+  - The header stays on one line on phones.
+  - In Docker on the default network, server discovery can't reach your LAN. Type the address, or run the container with `network_mode: host`.
 dependencies: []
 defaultUsername: ""
 defaultPassword: ""

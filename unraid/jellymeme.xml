@@ -19,8 +19,8 @@ Jellymeme reads subtitles and video through Jellyfin's HTTP API, so it needs no 
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/jellymeme.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/jellymeme.png</Icon>
-  <Changes>1.1.0: - Installs from the app stores of Cosmos, Umbrel, CasaOS/ZimaOS, Runtipi, Unraid and Portainer, through https://github.com/armanckeser/selfhost-apps. Or with one command and no checkout: `docker compose -f oci://ghcr.io/armanckeser/jellymeme-stack:latest up -d`.</Changes>
-  <License>MIT</License>
+  <Changes>1.3.0: - Sign in with your Jellyfin account, the way Jellyfin's own apps do: Jellymeme finds servers on your network, shows the users your server lists on the Jellyfin login screen, and takes a password or a Quick Connect code. You see only the libraries that user can open. API keys and `JELLYFIN_API_KEY` still work.</Changes>
+  <License>AGPL-3.0</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/jellymeme-1.png</Screenshot>
   <Config Name="Web UI" Target="8080" Default="3000" Mode="tcp" Description="Port for the web app." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/jellymeme" Mode="rw" Description="Everything the app keeps: its database and settings. Back this up." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/jellymeme</Config>
