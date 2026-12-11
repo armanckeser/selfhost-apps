@@ -9,8 +9,8 @@
     "media"
   ],
   "description": "Describe a scene from your Jellyfin library and get it as a captioned GIF or clip.",
-  "tipi_version": 1003000,
-  "version": "1.3.0",
+  "tipi_version": 1004001,
+  "version": "1.4.1",
   "source": "https://github.com/armanckeser/jellymeme",
   "website": "https://github.com/armanckeser/jellymeme",
   "exposable": true,
@@ -28,6 +28,6 @@
       "hint": "Set one if anyone else on your network can reach this server."
     }
   ],
-  "created_at": 1796510239000,
-  "updated_at": 1796510239000
+  "created_at": 1796848515000,
+  "updated_at": 1796848515000
 }
