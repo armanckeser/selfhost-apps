@@ -21,7 +21,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "1.10.0"
+          "default": "1.11.1"
         },
         {
           "name": "PORT",
