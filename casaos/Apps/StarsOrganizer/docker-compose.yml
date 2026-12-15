@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.11.1
+    image: ghcr.io/armanckeser/github-stars-organizer:1.11.2
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,33 +106,17 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.11.1
-  update_at: 2026-12-13
+  version: 1.11.2
+  update_at: 2026-12-14
   release_notes:
     en_US: |-
-      ## The stars table scrolls in one go
+      **Find alternatives** now returns better picks for archived projects.
 
-      The pages are gone. Repos load as you scroll, and search, View and your filters stay on screen the whole way down.
+      - MinIO brings up RustFS first. The old search took RustFS for an add-on because the description mentions MinIO.
+      - File Browser brings up FileBrowser Quantum, the active fork that shares the old name.
+      - License words in a description no longer steer the search.
 
-      ![On a phone: search, filters and the group heading stay at the top](https://github.com/armanckeser/stard/releases/download/v1.11.1/phone.png)
-
-      - Group headings stay right under the filters. In 1.11.0 they left a gap where rows showed through.
-      - Filters and the Group by buttons stay on one line. Swipe sideways to see the rest.
-      - On a wide screen the table scrolls inside a frame, and the column names stay visible.
-      - A new sort or filter starts from the first repo.
-      - The checkbox in the table header now selects every repo in the view.
-
-      ![On a wide screen: the table scrolls inside a frame](https://github.com/armanckeser/stard/releases/download/v1.11.1/desktop.png)
-
-      The table itself was rebuilt in [1.11.0](https://github.com/armanckeser/stard/releases/tag/v1.11.0), with before and after pictures.
-
-      ### Update
-
-      ```
-      npx github-stars-organizer@latest
-      ```
-
-      Self-hosting with Docker: pull the `latest` or `1.11.1` image and restart.
+      New guide: [how to find a maintained alternative to an archived GitHub repo](https://stard.armanckeser.com/guides/find-alternative-to-archived-github-repo/).
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues
