@@ -1,7 +1,7 @@
 name: jellymeme
 services:
   app:
-    image: ghcr.io/armanckeser/jellymeme:1.4.1
+    image: ghcr.io/armanckeser/jellymeme:1.5.0
     container_name: jellymeme-app
     restart: unless-stopped
     environment:
@@ -53,10 +53,17 @@ x-casaos:
   index: /
   port_map: "3000"
   scheme: http
-  version: 1.4.1
-  update_at: 2026-12-09
+  version: 1.5.0
+  update_at: 2026-12-24
   release_notes:
-    en_US: The search box now sits at the top of the home page, above the posters. On a phone the GIF results start without a scroll. The search box also shows when only one title is indexed.
+    en_US: |-
+      - **Results play much sooner.** In my test the first clip played after about 2 seconds; 1.4.2 took 12 to 21. All eight results played within 6 to 14 seconds; 1.4.2 took 24 to 42.
+      - **A quote with one wrong word finds the right line.** The search now also looks for lines with nearly all of your words close together. In a test on 300,000 film lines, that put the right line in the first five results 98% of the time, for quotes of five to nine words.
+      - **Edit keeps the subtitles.** A result opened in the editor starts with the caption from the search results.
+      - **Lines to try.** Four lines from your own library sit under the search box.
+      - **Share and Copy image.** After an export, send the file to another app, or copy a still and paste the picture into a chat. Browsers allow both only on HTTPS and localhost.
+
+      You don't need to index again.
   website: https://github.com/armanckeser/jellymeme
   repo: https://github.com/armanckeser/jellymeme
   support: https://github.com/armanckeser/jellymeme/issues
