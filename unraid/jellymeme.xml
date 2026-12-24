@@ -8,20 +8,21 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/armanckeser/jellymeme/issues</Support>
   <Project>https://github.com/armanckeser/jellymeme</Project>
-  <Overview>Describe a scene from your Jellyfin library and get it as a captioned GIF or clip.
+  <Overview>Giphy for your Jellyfin library. Type a line you remember and get the GIF.
 
-Describe a moment the way you'd tell a friend, &quot;when he admits the robot hand freaks him out&quot;, and Jellymeme finds it in your Jellyfin library. Trim it to the line you want, burn in the subtitles or your own caption, and export a GIF, a clip or a still.
+Type a line you half remember, from any show or film in your Jellyfin library, and Jellymeme shows the matching scenes as GIFs. Copy a link, download the GIF, or trim the clip, change the caption and save a GIF, a video or a still.
 
-Paste a list of scenes, such as the replies to a &quot;best scenes in this show&quot; thread, and every line becomes a clip in one montage.
+Paste a list of scenes, such as the replies to a &quot;best scenes in this show&quot; thread, and Jellymeme makes one montage from the clips.
 
-Jellymeme reads subtitles and video through Jellyfin's HTTP API, so it needs no access to your media files. Connect your Jellyfin server and an API key in Settings after installing. Indexing and rendering use the CPU; a Raspberry Pi works but is slow.</Overview>
+Needs Jellyfin 10.9 or newer and English text subtitles (SRT, ASS or a text track inside the MKV). After installing, open Jellymeme, click Connect Jellyfin and sign in with your Jellyfin account. Jellymeme reads everything through Jellyfin, so you share no media folders. No GPU needed.</Overview>
   <Category>MediaApp:Other</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/jellymeme.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/jellymeme.png</Icon>
-  <Changes>1.5.0: - **Results play much sooner.** In my test the first clip played after about 2 seconds; 1.4.2 took 12 to 21. All eight results played within 6 to 14 seconds; 1.4.2 took 24 to 42.</Changes>
+  <Changes>1.5.1: **Update if you use a password.** One internal address, `/_next/image`, answered without the password in every earlier version. Jellymeme never used that address, and 1.5.1 turns the address off.</Changes>
   <License>AGPL-3.0</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/jellymeme-1.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/jellymeme-2.png</Screenshot>
   <Config Name="Web UI" Target="8080" Default="3000" Mode="tcp" Description="Port for the web app." Type="Port" Display="always" Required="true" Mask="false">3000</Config>
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/jellymeme" Mode="rw" Description="Everything the app keeps: its database and settings. Back this up." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/jellymeme</Config>
   <Config Name="Password for the app (leave empty for no login)" Target="AUTH_PASSWORD" Default="" Description="Set one if anyone else on your network can reach this server." Type="Variable" Display="always" Required="false" Mask="true"></Config>

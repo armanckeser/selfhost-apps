@@ -111,8 +111,8 @@
       "type": 3,
       "title": "Jellymeme",
       "name": "jellymeme",
-      "description": "Describe a scene from your Jellyfin library and get it as a captioned GIF or clip.",
-      "note": "Describe a moment the way you'd tell a friend, \"when he admits the robot hand freaks him out\", and Jellymeme finds it in your Jellyfin library. Trim it to the line you want, burn in the subtitles or your own caption, and export a GIF, a clip or a still. Open http://&lt;server&gt;:3000 after it starts.",
+      "description": "Giphy for your Jellyfin library. Type a line you remember and get the GIF.",
+      "note": "Type a line you half remember, from any show or film in your Jellyfin library, and Jellymeme shows the matching scenes as GIFs. Copy a link, download the GIF, or trim the clip, change the caption and save a GIF, a video or a still. Open http://&lt;server&gt;:3000 after it starts.",
       "categories": [
         "media"
       ],
@@ -126,7 +126,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "1.5.0"
+          "default": "1.5.1"
         },
         {
           "name": "PORT",

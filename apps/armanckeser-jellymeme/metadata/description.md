@@ -1,9 +1,9 @@
 # Jellymeme
 
-Describe a moment the way you'd tell a friend, "when he admits the robot hand freaks him out", and Jellymeme finds it in your Jellyfin library. Trim it to the line you want, burn in the subtitles or your own caption, and export a GIF, a clip or a still.
+Type a line you half remember, from any show or film in your Jellyfin library, and Jellymeme shows the matching scenes as GIFs. Copy a link, download the GIF, or trim the clip, change the caption and save a GIF, a video or a still.
 
-Paste a list of scenes, such as the replies to a "best scenes in this show" thread, and every line becomes a clip in one montage.
+Paste a list of scenes, such as the replies to a "best scenes in this show" thread, and Jellymeme makes one montage from the clips.
 
-Jellymeme reads subtitles and video through Jellyfin's HTTP API, so it needs no access to your media files. Connect your Jellyfin server and an API key in Settings after installing. Indexing and rendering use the CPU; a Raspberry Pi works but is slow.
+Needs Jellyfin 10.9 or newer and English text subtitles (SRT, ASS or a text track inside the MKV). After installing, open Jellymeme, click Connect Jellyfin and sign in with your Jellyfin account. Jellymeme reads everything through Jellyfin, so you share no media folders. No GPU needed.
 
 Source: https://github.com/armanckeser/jellymeme
