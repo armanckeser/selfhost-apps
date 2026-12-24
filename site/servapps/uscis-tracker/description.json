@@ -7,7 +7,7 @@
     "self-hosted"
   ],
   "repository": "https://github.com/armanckeser/uscis-tracker",
-  "image": "ghcr.io/armanckeser/uscis-tracker:0.3.0",
+  "image": "ghcr.io/armanckeser/uscis-tracker:0.4.1",
   "supported_architectures": [
     "amd64",
     "arm64"

@@ -17,7 +17,7 @@ It sends a push notification when a case changes. The refresh runs from your own
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/uscis-tracker.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/uscis-tracker.png</Icon>
-  <Changes>0.3.0: - Installs from the app stores of Cosmos, Umbrel, CasaOS/ZimaOS, Runtipi, Unraid and Portainer, through https://github.com/armanckeser/selfhost-apps. Or with one command and no checkout: `docker compose -f oci://ghcr.io/armanckeser/uscis-tracker-stack:latest up -d`.</Changes>
+  <Changes>0.4.1: - **See how any visa bulletin cutoff has moved since 2015.** The Bulletin tab covers every category and country, final action and dates for filing. No case needed.</Changes>
   <License>AGPL-3.0-or-later</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/uscis-tracker-1.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/uscis-tracker-2.png</Screenshot>

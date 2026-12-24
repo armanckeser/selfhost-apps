@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-wishlist
 category: files
 name: Wishlist
-version: 0.34.0
+version: 0.34.3
 tagline: A wishlist that makes you wait before you buy.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/wishlist/icon.png
 description: |-
@@ -22,10 +22,11 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/wishlist/1.png
 path: ""
 releaseNotes: |-
-  - **Gift lists without accounts.** Set your list to Public, send the link, and friends can tap "I'll get this" without signing up, with an optional name and note. The item comes off the list for everyone, and you get a notification.
-  - **Sign-up is invite-only by default.** The first account can always be created. After that, `SIGNUP` decides: `invite` (the default; make invite links in Settings → Sharing), `open` or `closed`. To keep the old behavior, set `SIGNUP=open`.
-  - **Links can't reach your network.** The server refuses product links and redirects that point at private, loopback or other non-public addresses, so an account can't make Wishlist fetch pages on your LAN.
-  - SECURITY.md and a security section in deployment.md list what Wishlist exposes, which outside requests the server makes, and where your data lives.
+  - **Update if other people can reach your server.** The login form accepted requests of any size, so someone without an account could overload the server. That is fixed, along with other outdated packages.
+  - **Price checks keep going.** A slow store's page gets up to 90 seconds in the nightly check. Stopped items are retried every 3 days and pick up at the first good price.
+  - **It tells you what is wrong.** "Product looks gone", "Store doesn't allow checks" or "Link moved", where most used to say "Unreachable".
+  - **About half the memory.** Wishlist runs as one web process: 196 MB instead of 410 MB in our test. For a busy server, set `WEB_CONCURRENCY=2` or more.
+  - **A slow store no longer holds up everyone else** while it reads a pasted link.
 dependencies: []
 defaultUsername: ""
 defaultPassword: ""

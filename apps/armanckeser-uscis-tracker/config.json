@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "Know what moved on your green card case, and when your date comes up.",
-  "tipi_version": 3000,
-  "version": "0.3.0",
+  "tipi_version": 4001,
+  "version": "0.4.1",
   "source": "https://github.com/armanckeser/uscis-tracker",
   "website": "https://github.com/armanckeser/uscis-tracker",
   "exposable": true,
@@ -36,6 +36,6 @@
       "hint": "Set one if anyone else on your network can reach this server."
     }
   ],
-  "created_at": 1792876007000,
-  "updated_at": 1792876007000
+  "created_at": 1798152103000,
+  "updated_at": 1798152103000
 }

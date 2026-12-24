@@ -97,7 +97,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "0.34.0"
+          "default": "0.34.3"
         },
         {
           "name": "PORT",
@@ -161,7 +161,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "0.3.0"
+          "default": "0.4.1"
         },
         {
           "name": "PORT",

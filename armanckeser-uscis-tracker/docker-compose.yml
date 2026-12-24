@@ -5,7 +5,7 @@ services:
       APP_HOST: uscis-tracker_app_1
       APP_PORT: 8080
   app:
-    image: ghcr.io/armanckeser/uscis-tracker:0.3.0
+    image: ghcr.io/armanckeser/uscis-tracker:0.4.1
     container_name: uscis-tracker_app_1
     restart: on-failure
     stop_grace_period: 1m
