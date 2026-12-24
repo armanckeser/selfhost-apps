@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-jellymeme
 category: media
 name: Jellymeme
-version: 1.5.1
+version: 1.6.0
 tagline: Giphy for your Jellyfin library. Type a line you remember and get the GIF.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/jellymeme/icon.png
 description: |-
@@ -23,13 +23,12 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/jellymeme/2.png
 path: ""
 releaseNotes: |-
-  **Update if you use a password.** One internal address, `/_next/image`, answered without the password in every earlier version. Jellymeme never used that address, and 1.5.1 turns the address off.
+  **Update soon if other people can reach your server.** 1.6.0 replaces the versions of Next.js, sharp and other packages that had known security problems. I don't know of anyone using those problems against Jellymeme.
 
-  - **Clearer first screen.** The page now says which password to type. Your Jellyfin password goes on the next screen, after **Connect Jellyfin**.
-  - **Version number.** Settings shows which version you run, with links to these notes and to report a problem.
-  - **Tab icon.** Jellymeme has an icon in the browser tab and on a phone's home screen.
-  - **New README and docs.** What works and what doesn't (English text subtitles only, Jellyfin 10.9 or newer), one install command, and how to update or remove Jellymeme.
-  - **Report a wrong match.** If a line finds the wrong scene, [send the line](https://github.com/armanckeser/jellymeme/issues/new/choose). Search is tested on lines like that.
+  - **Copy link for finished files.** After you make a GIF or video in the editor, click **Copy link** and paste the link into a chat. The link opens without the Jellymeme password, so anyone who has the link can watch that file. Everything else stays behind the password. Deleting the cut turns the link off.
+  - **Works on a plain home address.** Browsers block Share and Copy image without HTTPS. Copy link works there too, and tells you when the link only opens on your network.
+
+  Discord and Slack can show the GIF only when your server can be reached from the internet. Otherwise, download the GIF and upload the file.
 
   **Update:** `docker pull ghcr.io/armanckeser/jellymeme:latest && docker rm -f jellymeme`, then run your install command again. Your shows and sign-in are kept.
 dependencies: []

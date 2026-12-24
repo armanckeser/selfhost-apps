@@ -7,7 +7,7 @@
     "self-hosted"
   ],
   "repository": "https://github.com/armanckeser/jellymeme",
-  "image": "ghcr.io/armanckeser/jellymeme:1.5.1",
+  "image": "ghcr.io/armanckeser/jellymeme:1.6.0",
   "supported_architectures": [
     "amd64",
     "arm64"
