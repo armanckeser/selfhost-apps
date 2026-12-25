@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-kumbara
 category: finance
 name: Kumbara
-version: 0.30.0
+version: 0.36.3
 tagline: Budgeting that files your bank feed for you and opens instantly on your phone.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/icon.png
 description: |-
@@ -24,7 +24,19 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/3.png
   - https://armanckeser.github.io/selfhost-apps/umbrel/kumbara/4.png
 path: ""
-releaseNotes: Make a new agent token from More, then Agent access, then New token. Agents using the old token stop working at once, so a leaked token is easy to retire. (#57)
+releaseNotes: |-
+  **Security fix, please update.** In the Docker images 0.32.0 to 0.36.2, a story could carry a database query that read your bank link and the app's stored secrets. Writing one takes a connected AI assistant, your agent token, or access to the app with sign-in turned off. Story queries now sign in as a read-only user that can't see either. App store installs were on 0.30.0, which doesn't have the problem.
+
+  New since 0.30.0:
+
+  - The app now has four tabs: Today, Activity, Plan and Wealth. Today opens on what's left to spend this month, how many transactions need sorting and the next bill.
+  - Ask your AI assistant for a story about your money, and Kumbara draws the charts from your own numbers. Tap a value to see the transactions behind it. The story tools only write stories, never transactions.
+  - Bills lists card credits you still have money left on, with the amount and the last day to use them. Kumbara finds monthly and twice-a-year credits from ones you've received before.
+  - Activity says when a charge was on a trip.
+  - Tap a merchant's name in a transaction to see its year month by month.
+  - The budget's income card shows what came in, what was expected and what's left to allocate.
+  - On a phone, search on Activity and Merchants is now at the bottom of the screen, and sorting a transaction takes two taps.
+  - Kumbara now logs which pages and merchants you open, in your own database, and deletes entries after a year. It doesn't log amounts or anything you type.
 dependencies: []
 defaultUsername: ""
 defaultPassword: ""
