@@ -19,7 +19,7 @@ Kumbara is a phone app you install from the browser. Every screen loads from dat
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/kumbara.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/kumbara.png</Icon>
-  <Changes>0.36.4: **Security fix, please update.** Up to 0.36.3, one request to the server could swap your account names, store names and dates for made-up values, round every amount to whole dollars and break your bank link, with no way to undo that. If sign-in was off, which is the default, any device on your network could send the request, and possibly a website open in your browser. If sign-in was on, the request needed your login or your agent token.</Changes>
+  <Changes>0.37.0: **The one-container version opens now, pages respond at once on a home network, and you can import a CSV.**</Changes>
   <License>AGPL-3.0-or-later</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/kumbara-1.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/kumbara-2.png</Screenshot>
