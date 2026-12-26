@@ -34,7 +34,7 @@
         "self-hosted"
       ],
       "repository": "https://github.com/armanckeser/kumbara",
-      "image": "ghcr.io/armanckeser/kumbara:0.36.3",
+      "image": "ghcr.io/armanckeser/kumbara:0.36.4",
       "supported_architectures": [
         "amd64",
         "arm64"

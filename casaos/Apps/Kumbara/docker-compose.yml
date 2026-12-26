@@ -1,7 +1,7 @@
 name: kumbara
 services:
   app:
-    image: ghcr.io/armanckeser/kumbara:0.36.3
+    image: ghcr.io/armanckeser/kumbara:0.36.4
     container_name: kumbara-app
     restart: unless-stopped
     environment:
@@ -101,22 +101,17 @@ x-casaos:
   index: /
   port_map: "5182"
   scheme: http
-  version: 0.36.3
-  update_at: 2026-12-25
+  version: 0.36.4
+  update_at: 2026-12-26
   release_notes:
     en_US: |-
-      **Security fix, please update.** In the Docker images 0.32.0 to 0.36.2, a story could carry a database query that read your bank link and the app's stored secrets. Writing one takes a connected AI assistant, your agent token, or access to the app with sign-in turned off. Story queries now sign in as a read-only user that can't see either. App store installs were on 0.30.0, which doesn't have the problem.
+      **Security fix, please update.** Up to 0.36.3, one request to the server could swap your account names, store names and dates for made-up values, round every amount to whole dollars and break your bank link, with no way to undo that. If sign-in was off, which is the default, any device on your network could send the request, and possibly a website open in your browser. If sign-in was on, the request needed your login or your agent token.
 
-      New since 0.30.0:
+      The request belonged to a developer tool that should never have been in the released app. That tool is gone from the released app, and Kumbara now also refuses changes sent from other websites.
 
-      - The app now has four tabs: Today, Activity, Plan and Wealth. Today opens on what's left to spend this month, how many transactions need sorting and the next bill.
-      - Ask your AI assistant for a story about your money, and Kumbara draws the charts from your own numbers. Tap a value to see the transactions behind it. The story tools only write stories, never transactions.
-      - Bills lists card credits you still have money left on, with the amount and the last day to use them. Kumbara finds monthly and twice-a-year credits from ones you've received before.
-      - Activity says when a charge was on a trip.
-      - Tap a merchant's name in a transaction to see its year month by month.
-      - The budget's income card shows what came in, what was expected and what's left to allocate.
-      - On a phone, search on Activity and Merchants is now at the bottom of the screen, and sorting a transaction takes two taps.
-      - Kumbara now logs which pages and merchants you open, in your own database, and deletes entries after a year. It doesn't log amounts or anything you type.
+      I don't know of anyone this happened to. If all your accounts are now called "Account 1", "Account 2" and so on, and amounts have lost their cents, restore a database backup from before the change.
+
+      Your own scripts and AI assistants keep working.
   website: https://github.com/armanckeser/kumbara
   repo: https://github.com/armanckeser/kumbara
   support: https://github.com/armanckeser/kumbara/issues
