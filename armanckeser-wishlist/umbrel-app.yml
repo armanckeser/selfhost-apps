@@ -2,7 +2,7 @@ manifestVersion: 1
 id: armanckeser-wishlist
 category: files
 name: Wishlist
-version: 0.34.3
+version: 0.35.0
 tagline: A wishlist that makes you wait before you buy.
 icon: https://armanckeser.github.io/selfhost-apps/umbrel/wishlist/icon.png
 description: |-
@@ -22,11 +22,17 @@ gallery:
   - https://armanckeser.github.io/selfhost-apps/umbrel/wishlist/1.png
 path: ""
 releaseNotes: |-
-  - **Update if other people can reach your server.** The login form accepted requests of any size, so someone without an account could overload the server. That is fixed, along with other outdated packages.
-  - **Price checks keep going.** A slow store's page gets up to 90 seconds in the nightly check. Stopped items are retried every 3 days and pick up at the first good price.
-  - **It tells you what is wrong.** "Product looks gone", "Store doesn't allow checks" or "Link moved", where most used to say "Unreachable".
-  - **About half the memory.** Wishlist runs as one web process: 196 MB instead of 410 MB in our test. For a busy server, set `WEB_CONCURRENCY=2` or more.
-  - **A slow store no longer holds up everyone else** while it reads a pasted link.
+  **Prices from shops outside the US are read correctly and shown in the shop's currency, when the page says which one.**
+
+  - **Right number, right currency.** A German page saying `1.299,00 €` was read as $1.29. Wishlist now shows €1,299. Other currencies work the same way when the page gives a currency code or a symbol like ¥ or £. Otherwise the price shows "$".
+  - **What happens to items you already have:** they keep their price and the "$" until a price check finds a currency on the shop's page. If the old prices can't be compared with the new one, the graph starts again from that check, so you don't get a false "price dropped" message. Items with price checks turned off stay as they are.
+  - **Copy buttons work at an `http://` address.** Copying your wishlist link or an invite link did nothing when Wishlist was opened at an address like `http://nas:8080`.
+
+  Not included: Wishlist doesn't convert currencies. Your allowance and the wait before you buy use the plain number, so a ¥10,240 item counts as 10,240. When a wrong price is corrected, that item's wait can get longer. Items you type in without a link show "$".
+
+  The update adds one column to the database by itself at the first start.
+
+  **Please don't use the `ghcr.io/armanckeser/wishlist:latest` image.** By mistake, `latest` is the one-container version. Use `:aio` for one container, or a version number like `:0.35.0` with your own Postgres. The install command in the README and the app stores already do this. If you run your own copy of `docker-compose.selfhost.yml` without `TAG`, your lists may be in the app container's `/data` volume, so don't switch before you have copied that volume.
 dependencies: []
 defaultUsername: ""
 defaultPassword: ""

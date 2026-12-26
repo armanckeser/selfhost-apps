@@ -59,7 +59,7 @@
         "self-hosted"
       ],
       "repository": "https://github.com/armanckeser/wishlist",
-      "image": "ghcr.io/armanckeser/wishlist:0.34.3",
+      "image": "ghcr.io/armanckeser/wishlist:0.35.0",
       "supported_architectures": [
         "amd64",
         "arm64"
