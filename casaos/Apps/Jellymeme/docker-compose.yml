@@ -1,7 +1,7 @@
 name: jellymeme
 services:
   app:
-    image: ghcr.io/armanckeser/jellymeme:1.6.0
+    image: ghcr.io/armanckeser/jellymeme:1.7.0
     container_name: jellymeme-app
     restart: unless-stopped
     environment:
@@ -54,18 +54,28 @@ x-casaos:
   index: /
   port_map: "3000"
   scheme: http
-  version: 1.6.0
-  update_at: 2026-12-24
+  version: 1.7.0
+  update_at: 2026-12-26
   release_notes:
     en_US: |-
-      **Update soon if other people can reach your server.** 1.6.0 replaces the versions of Next.js, sharp and other packages that had known security problems. I don't know of anyone using those problems against Jellymeme.
+      **Clips are ready sooner, and the download is a third smaller.**
 
-      - **Copy link for finished files.** After you make a GIF or video in the editor, click **Copy link** and paste the link into a chat. The link opens without the Jellymeme password, so anyone who has the link can watch that file. Everything else stays behind the password. Deleting the cut turns the link off.
-      - **Works on a plain home address.** Browsers block Share and Copy image without HTTPS. Copy link works there too, and tells you when the link only opens on your network.
+      - **See results almost at once.** A search shows pictures in about 1 to 2 seconds, and each clip plays as soon as the clip is ready. All 8 clips of a 1080p film took 6 seconds on my laptop, down from 15. The first clip of a 1080p film takes about half a second longer than before.
+      - **Faster exports.** A cut of about 15 clips took 11 to 15 seconds as an MP4, down from over a minute. A picture takes under a second. WebM exports are 5 to 9 times faster, and the files are 10 to 18% larger.
+      - **Better colours for older, DVD-quality video.** Reds came out slightly orange. Interlaced and widescreen DVD rips can still look that way. Clips you already made keep their old colours until Jellymeme makes them again.
+      - **Quicker first search after a restart:** about 0.2 seconds, down from 0.7.
+      - **Smaller image:** 290 MB to download, down from 437.
+      - **Clearer setup.** Jellymeme says when your first show is ready to search, and explains what to type when `localhost` can't reach Jellyfin.
 
-      Discord and Slack can show the GIF only when your server can be reached from the internet. Otherwise, download the GIF and upload the file.
+      HDR, 4K and some DVD video still goes through Jellyfin's converter. Those results show "Loading…" instead of a picture, and don't get the search speeds above.
+
+      **New install on Linux, with Jellyfin on the same machine?** The install command now has `--add-host host.docker.internal:host-gateway`, which helps Jellymeme find Jellyfin on port 8096. If you're already connected, you don't need to change anything.
+
+      **Only if you use host networking and open Jellymeme by an IPv6 address:** set `HOSTNAME=::` (`-e HOSTNAME=::`, or under `environment:` in Compose).
 
       **Update:** `docker pull ghcr.io/armanckeser/jellymeme:latest && docker rm -f jellymeme`, then run your install command again. Your shows and sign-in are kept.
+
+      **With Compose:** run your Compose command again with the same password and `--pull always` at the end.
   website: https://github.com/armanckeser/jellymeme
   repo: https://github.com/armanckeser/jellymeme
   support: https://github.com/armanckeser/jellymeme/issues

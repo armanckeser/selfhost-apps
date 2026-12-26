@@ -19,7 +19,7 @@ Needs Jellyfin 10.9 or newer and English text subtitles (SRT, ASS or a text trac
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/jellymeme.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/icons/jellymeme.png</Icon>
-  <Changes>1.6.0: **Update soon if other people can reach your server.** 1.6.0 replaces the versions of Next.js, sharp and other packages that had known security problems. I don't know of anyone using those problems against Jellymeme.</Changes>
+  <Changes>1.7.0: **Clips are ready sooner, and the download is a third smaller.**</Changes>
   <License>AGPL-3.0</License>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/jellymeme-1.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/armanckeser/selfhost-apps/main/unraid/screenshots/jellymeme-2.png</Screenshot>

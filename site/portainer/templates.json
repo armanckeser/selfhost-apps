@@ -126,7 +126,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "1.6.0"
+          "default": "1.7.0"
         },
         {
           "name": "PORT",
