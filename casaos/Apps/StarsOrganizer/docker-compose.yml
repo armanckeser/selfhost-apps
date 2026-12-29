@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.11.2
+    image: ghcr.io/armanckeser/github-stars-organizer:1.12.1
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,17 +106,23 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.11.2
-  update_at: 2026-12-14
+  version: 1.12.1
+  update_at: 2026-12-29
   release_notes:
     en_US: |-
-      **Find alternatives** now returns better picks for archived projects.
+      **A shorter command**
 
-      - MinIO brings up RustFS first. The old search took RustFS for an add-on because the description mentions MinIO.
-      - File Browser brings up FileBrowser Quantum, the active fork that shares the old name.
-      - License words in a description no longer steer the search.
+      ```bash
+      npx gh-stard dead
+      ```
 
-      New guide: [how to find a maintained alternative to an archived GitHub repo](https://stard.armanckeser.com/guides/find-alternative-to-archived-github-repo/).
+      Same program, shorter name. Run this in a folder with a `package.json` or `.mcp.json` to see which npm packages are dead and what to use now. `npx gh-stard` on its own opens the organizer for your GitHub stars.
+
+      `npx github-stars-organizer` keeps working, and both names get every release.
+
+      Or paste this to Claude Code, Cursor or Codex:
+
+      > Run npx gh-stard dead and tell me which packages are dead and what to use instead.
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues
