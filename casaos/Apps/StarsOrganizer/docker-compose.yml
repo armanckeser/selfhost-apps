@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.12.1
+    image: ghcr.io/armanckeser/github-stars-organizer:1.13.0
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -106,23 +106,29 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.12.1
+  version: 1.13.0
   update_at: 2026-12-29
   release_notes:
     en_US: |-
-      **A shorter command**
+      **Old versions in your project**
 
       ```bash
       npx gh-stard dead
       ```
 
-      Same program, shorter name. Run this in a folder with a `package.json` or `.mcp.json` to see which npm packages are dead and what to use now. `npx gh-stard` on its own opens the organizer for your GitHub stars.
+      The command used to check only the newest release of each package, so an app stuck on an old, unsafe version could hear "none are dead". Now the installed versions in `package-lock.json` get checked too.
 
-      `npx github-stars-organizer` keeps working, and both names get every release.
+      ![The same app checked twice. Version 1.12.1 says none of the 36 packages are dead. Version 1.13.0 also lists 3 installed versions nobody supports, including the file uploader multer 1.4.5](https://github.com/armanckeser/stard/releases/download/v1.13.0/old-versions.png)
+
+      - Your own packages come first, with the message from the maintainers.
+      - Old versions brought in by other packages are grouped under the package to update.
+      - `--json` has a new `oldVersions` list.
+
+      pnpm and Yarn lockfiles are not read yet, and the output says so.
 
       Or paste this to Claude Code, Cursor or Codex:
 
-      > Run npx gh-stard dead and tell me which packages are dead and what to use instead.
+      > Run npx gh-stard dead and tell me which packages are dead or out of support, and what to use instead.
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues
