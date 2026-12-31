@@ -1,7 +1,7 @@
 name: github-stars-organizer
 services:
   app:
-    image: ghcr.io/armanckeser/github-stars-organizer:1.13.0
+    image: ghcr.io/armanckeser/github-stars-organizer:2.0.0
     container_name: github-stars-organizer-app
     restart: unless-stopped
     environment:
@@ -94,7 +94,7 @@ x-casaos:
     en_US: |-
       Stars Organizer imports every repo you have starred on GitHub into one searchable table, with language, stars, last push and a health score. Tag repos, rate them, write notes, and sort them into GitHub Lists. Lists you make here are real GitHub Lists, so they show on your profile.
 
-      Explore finds repos you starred and forgot, and the ones that went quiet or were archived, so you can unstar them in bulk.
+      Insights shows what your stars say about you: every star as one dot, by language or by whether the repo is still alive, what each year was about, and the young repos you starred before most people did. Repos that went quiet or were archived are marked, so you can unstar them in bulk.
 
       Needs a classic GitHub token with the repo scope, which you paste into the install form. Create one at https://github.com/settings/tokens/new?scopes=repo Tags, ratings and notes stay in this server's database; Lists and unstars are written to GitHub. Not affiliated with GitHub.
   tips:
@@ -106,29 +106,45 @@ x-casaos:
   index: /
   port_map: "5184"
   scheme: http
-  version: 1.13.0
-  update_at: 2026-12-29
+  version: 2.0.0
+  update_at: 2026-12-30
   release_notes:
     en_US: |-
-      **Old versions in your project**
+      ## Stard has a new layout and three pages about your stars
 
-      ```bash
-      npx gh-stard dead
+      | Early finds | Your taste |
+      |---|---|
+      | ![Each repo's stars as a line, all lined up on the day it was starred](https://github.com/armanckeser/stard/releases/download/v2.0.0/early-finds.png) | ![Every star as one dot, stacked by month and colored by language](https://github.com/armanckeser/stard/releases/download/v2.0.0/your-taste.png) |
+
+      - **Early finds:** repos you starred before they took off. [See yours](https://stard.armanckeser.com/finds)
+      - **Your taste:** one dot per star, by language, by whether the repo is still alive, or by List. It replaces Explore. [See yours](https://stard.armanckeser.com/explore)
+      - **2026 Wrapped** now opens inside Stard.
+      - A Share button for X, Bluesky, Threads, LinkedIn, WhatsApp and Telegram.
+      - New navigation: Home, Stars, Insights, Play, README and Discover.
+
+      In your own copy, Early finds and Wrapped ask for a username, then read that account's public stars from stard.armanckeser.com.
+
+      ### Before you update
+
+      - `npx` needs Node 22 or newer. Node 20 stopped getting security fixes in April.
+      - Options go after the command: `search pdf --json` works, `--json search pdf` is an error.
+
+      ### Command line
+
+      - `--version` prints the version. It used to crash (#278).
+      - A mistyped option gets a one-line message.
+      - `search --help` and `dead --help` show help for that command only.
+
+      ### Update
+
+      ```
+      npx gh-stard@latest
       ```
 
-      The command used to check only the newest release of each package, so an app stuck on an old, unsafe version could hear "none are dead". Now the installed versions in `package-lock.json` get checked too.
+      Self-hosting with Docker: update the same way you installed it, so your tags, ratings and notes stay where they are.
 
-      ![The same app checked twice. Version 1.12.1 says none of the 36 packages are dead. Version 1.13.0 also lists 3 installed versions nobody supports, including the file uploader multer 1.4.5](https://github.com/armanckeser/stard/releases/download/v1.13.0/old-versions.png)
-
-      - Your own packages come first, with the message from the maintainers.
-      - Old versions brought in by other packages are grouped under the package to update.
-      - `--json` has a new `oldVersions` list.
-
-      pnpm and Yarn lockfiles are not read yet, and the output says so.
-
-      Or paste this to Claude Code, Cursor or Codex:
-
-      > Run npx gh-stard dead and tell me which packages are dead or out of support, and what to use instead.
+      - The one-line `docker compose -f oci://...` command: run it again.
+      - The all-in-one container: pull the `aio` image and start it again with the same `/data` volume.
   website: https://github.com/armanckeser/stard
   repo: https://github.com/armanckeser/stard
   support: https://github.com/armanckeser/stard/issues

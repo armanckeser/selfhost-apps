@@ -34,12 +34,59 @@
       <li class="app">
         <img src="servapps/github-stars-organizer/icon.png" alt="" width="56" height="56" />
         <div>
-          <h3><a href="https://github.com/armanckeser/stard">Stars Organizer</a> <span class="version">1.13.0</span></h3>
+          <h3><a href="https://github.com/armanckeser/stard">Stars Organizer</a> <span class="version">2.0.0</span></h3>
           <p>Search, tag, rate and sort your GitHub stars into GitHub Lists.</p>
           <details>
             <summary>Docker</summary>
             <pre>docker compose -f oci://ghcr.io/armanckeser/github-stars-organizer-stack:latest up -d
 docker run -d -p 5184:8080 -v github-stars-organizer:/data ghcr.io/armanckeser/github-stars-organizer:aio</pre>
+          </details>
+        </div>
+      </li>
+      <li class="app">
+        <img src="servapps/kumbara/icon.png" alt="" width="56" height="56" />
+        <div>
+          <h3><a href="https://github.com/armanckeser/kumbara">Kumbara</a> <span class="version">0.37.0</span></h3>
+          <p>Budgeting that files your bank feed for you and opens instantly on your phone.</p>
+          <details>
+            <summary>Docker</summary>
+            <pre>docker compose -f oci://ghcr.io/armanckeser/kumbara-stack:latest up -d
+docker run -d -p 5182:8080 -v kumbara:/data ghcr.io/armanckeser/kumbara:aio</pre>
+          </details>
+        </div>
+      </li>
+      <li class="app">
+        <img src="servapps/wishlist/icon.png" alt="" width="56" height="56" />
+        <div>
+          <h3><a href="https://github.com/armanckeser/wishlist">Wishlist</a> <span class="version">0.35.0</span></h3>
+          <p>A wishlist that makes you wait before you buy.</p>
+          <details>
+            <summary>Docker</summary>
+            <pre>docker compose -f oci://ghcr.io/armanckeser/wishlist-stack:latest up -d
+docker run -d -p 5185:8080 -v wishlist:/data ghcr.io/armanckeser/wishlist:aio</pre>
+          </details>
+        </div>
+      </li>
+      <li class="app">
+        <img src="servapps/jellymeme/icon.png" alt="" width="56" height="56" />
+        <div>
+          <h3><a href="https://github.com/armanckeser/jellymeme">Jellymeme</a> <span class="version">1.7.0</span></h3>
+          <p>Giphy for your Jellyfin library. Type a line you remember and get the GIF.</p>
+          <details>
+            <summary>Docker</summary>
+            <pre>docker compose -f oci://ghcr.io/armanckeser/jellymeme-stack:latest up -d</pre>
+          </details>
+        </div>
+      </li>
+      <li class="app">
+        <img src="servapps/uscis-tracker/icon.png" alt="" width="56" height="56" />
+        <div>
+          <h3><a href="https://github.com/armanckeser/uscis-tracker">USCIS Tracker</a> <span class="version">0.4.1</span></h3>
+          <p>Know what moved on your green card case, and when your date comes up.</p>
+          <details>
+            <summary>Docker</summary>
+            <pre>docker compose -f oci://ghcr.io/armanckeser/uscis-tracker-stack:latest up -d
+docker run -d -p 5181:8080 -v uscis-tracker:/data ghcr.io/armanckeser/uscis-tracker:aio</pre>
           </details>
         </div>
       </li></ul>

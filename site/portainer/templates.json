@@ -21,7 +21,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "1.13.0"
+          "default": "2.0.0"
         },
         {
           "name": "PORT",
@@ -33,6 +33,140 @@
           "label": "GitHub token (classic, repo scope)",
           "description": "Create one at https://github.com/settings/tokens/new?scopes=repo",
           "default": ""
+        },
+        {
+          "name": "AUTH_PASSWORD",
+          "label": "Password for the app (leave empty for no login)",
+          "description": "Set one if anyone else on your network can reach this server.",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": 3,
+      "title": "Kumbara",
+      "name": "kumbara",
+      "description": "Budgeting that files your bank feed for you and opens instantly on your phone.",
+      "note": "Kumbara pulls your bank transactions through SimpleFIN and files what it recognizes. For the rest it asks once per merchant, and one answer covers every charge from that merchant. Transfers between your own accounts are paired, so they never count as spending. Open http://&lt;server&gt;:5182 after it starts.",
+      "categories": [
+        "finance"
+      ],
+      "platform": "linux",
+      "logo": "https://armanckeser.github.io/selfhost-apps/portainer/kumbara.png",
+      "repository": {
+        "url": "https://github.com/armanckeser/kumbara",
+        "stackfile": "app/docker-compose.selfhost.yml"
+      },
+      "env": [
+        {
+          "name": "TAG",
+          "label": "Version",
+          "default": "0.37.0"
+        },
+        {
+          "name": "PORT",
+          "label": "Web port on this server",
+          "default": "5182"
+        },
+        {
+          "name": "AUTH_PASSWORD",
+          "label": "Password for the app (leave empty for no login)",
+          "description": "Set one if anyone else on your network can reach this server.",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": 3,
+      "title": "Wishlist",
+      "name": "wishlist",
+      "description": "A wishlist that makes you wait before you buy.",
+      "note": "Wishlist gives you an allowance that grows by the second. Paste a product link and the name, photo and price fill in; prices are checked daily and you are told when they drop. Open http://&lt;server&gt;:5185 after it starts.",
+      "categories": [
+        "shopping"
+      ],
+      "platform": "linux",
+      "logo": "https://armanckeser.github.io/selfhost-apps/portainer/wishlist.png",
+      "repository": {
+        "url": "https://github.com/armanckeser/wishlist",
+        "stackfile": "docker-compose.selfhost.yml"
+      },
+      "env": [
+        {
+          "name": "TAG",
+          "label": "Version",
+          "default": "0.35.0"
+        },
+        {
+          "name": "PORT",
+          "label": "Web port on this server",
+          "default": "5185"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": 3,
+      "title": "Jellymeme",
+      "name": "jellymeme",
+      "description": "Giphy for your Jellyfin library. Type a line you remember and get the GIF.",
+      "note": "Type a line you half remember, from any show or film in your Jellyfin library, and Jellymeme shows the matching scenes as GIFs. Copy a link, download the GIF, or trim the clip, change the caption and save a GIF, a video or a still. Open http://&lt;server&gt;:3000 after it starts.",
+      "categories": [
+        "media"
+      ],
+      "platform": "linux",
+      "logo": "https://armanckeser.github.io/selfhost-apps/portainer/jellymeme.png",
+      "repository": {
+        "url": "https://github.com/armanckeser/jellymeme",
+        "stackfile": "docker-compose.selfhost.yml"
+      },
+      "env": [
+        {
+          "name": "TAG",
+          "label": "Version",
+          "default": "1.7.0"
+        },
+        {
+          "name": "PORT",
+          "label": "Web port on this server",
+          "default": "3000"
+        },
+        {
+          "name": "AUTH_PASSWORD",
+          "label": "Password for the app (leave empty for no login)",
+          "description": "Set one if anyone else on your network can reach this server.",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": 3,
+      "title": "USCIS Tracker",
+      "name": "uscis-tracker",
+      "description": "Know what moved on your green card case, and when your date comes up.",
+      "note": "One tap from a signed-in my.uscis.gov tab reads every case in your household. The tracker keeps the full history, shows what changed since you last looked (including the updates USCIS never announces), and estimates when the visa bulletin will reach your priority date. Open http://&lt;server&gt;:5181 after it starts.",
+      "categories": [
+        "utilities"
+      ],
+      "platform": "linux",
+      "logo": "https://armanckeser.github.io/selfhost-apps/portainer/uscis-tracker.png",
+      "repository": {
+        "url": "https://github.com/armanckeser/uscis-tracker",
+        "stackfile": "docker-compose.selfhost.yml"
+      },
+      "env": [
+        {
+          "name": "TAG",
+          "label": "Version",
+          "default": "0.4.1"
+        },
+        {
+          "name": "PORT",
+          "label": "Web port on this server",
+          "default": "5181"
         },
         {
           "name": "AUTH_PASSWORD",
