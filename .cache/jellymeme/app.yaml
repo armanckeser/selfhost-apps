@@ -1,0 +1,36 @@
+# Store listing for Jellymeme. armanckeser/selfhost-apps reads this file from the latest release and
+# generates every store package from it (Cosmos, Umbrel, CasaOS/ZimaOS, Runtipi, Unraid, Portainer).
+# Paths are relative to the repo root.
+
+id: jellymeme
+name: Jellymeme
+auth: builtin
+tagline: Giphy for your Jellyfin library. Type a line you remember and get the GIF.
+description: |
+  Type a line you half remember, from any show or film in your Jellyfin library, and Jellymeme shows the matching scenes as GIFs. Copy a link, download the GIF, or trim the clip, change the caption and save a GIF, a video or a still.
+
+  Paste a list of scenes, such as the replies to a "best scenes in this show" thread, and Jellymeme makes one montage from the clips.
+
+  Needs Jellyfin 10.9 or newer and English text subtitles (SRT, ASS or a text track inside the MKV). After installing, open Jellymeme, click Connect Jellyfin and sign in with your Jellyfin account. Jellymeme reads everything through Jellyfin, so you share no media folders. No GPU needed.
+category: media
+developer: Armanc Keser
+website: https://github.com/armanckeser/jellymeme
+repo: https://github.com/armanckeser/jellymeme
+support: https://github.com/armanckeser/jellymeme/issues
+license: AGPL-3.0
+icon: selfhost/icon.png
+screenshots:
+  - img/search.png
+  - img/editor.png
+image: ghcr.io/armanckeser/jellymeme
+compose: docker-compose.selfhost.yml
+# Already one container; there is no all-in-one image.
+aio: false
+host_port: 3000
+services:
+  app:
+    image: ghcr.io/armanckeser/jellymeme:${version}
+    port: 8080
+    volumes:
+      data: /data
+env: []
